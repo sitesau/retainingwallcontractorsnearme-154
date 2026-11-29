@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1036,
+  "structure": "umbrella",
+  "slug": "retainingwallcontractorsnearme-154",
+  "project": "retaining-wall-contractors-5cef548607d04210f676eb15a35d0457a4ac",
+  "parent_t1_ref": "retainingwallcontractorsnearme-009",
+  "node_role": "buffer",
+  "money_target": "retainingwallcontractorsnearme.com",
+  "primary_kw": "retaining wall contractors",
+  "intended_url": "http://retaining-wall-contractors-5cef548607d04210f676eb15a35d0457a4ac.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "0d2c67e6405f4ce4",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/retaining-wall-contractors/",
+      "anchor": "Retaining Wall Contractors: A Practical Homeowner Guide",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
